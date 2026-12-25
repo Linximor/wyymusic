@@ -1,0 +1,71 @@
+@font-face {
+  font-family: "iconfont"; /* Project id 5261054 */
+  src: url('iconfont.woff2?t=1797230463827') format('woff2'),
+       url('iconfont.woff?t=1797230463827') format('woff'),
+       url('iconfont.ttf?t=1797230463827') format('truetype');
+}
+
+.iconfont {
+  font-family: "iconfont" !important;
+  font-size: 16px;
+  font-style: normal;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.icon-xiangzuojiantou:before {
+  content: "\e660";
+}
+
+.icon-yonghu:before {
+  content: "\e652";
+}
+
+.icon-youjiantou:before {
+  content: "\e6ab";
+}
+
+.icon-yinliang:before {
+  content: "\e87a";
+}
+
+.icon-danquxunhuan:before {
+  content: "\e66d";
+}
+
+.icon-huanfu:before {
+  content: "\e622";
+}
+
+.icon-24gl-shuffle:before {
+  content: "\ea75";
+}
+
+.icon-icon-honglvdeng:before {
+  content: "\e6d6";
+}
+
+.icon-shangyiqu:before {
+  content: "\e614";
+}
+
+.icon-gedan:before {
+  content: "\e636";
+}
+
+.icon-shunxubofang:before {
+  content: "\e642";
+}
+
+.icon-yinle:before {
+  content: "\e99a";
+}
+
+.icon-bofang-copy:before {
+  content: "\e607";
+}
+
+.icon-wangyiyun1:before {
+  content: "\e600";
+}
+
